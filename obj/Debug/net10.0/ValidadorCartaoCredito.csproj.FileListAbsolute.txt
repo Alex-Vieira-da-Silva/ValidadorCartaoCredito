@@ -1,0 +1,14 @@
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\bin\Debug\net10.0\ValidadorCartaoCredito.exe
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\bin\Debug\net10.0\ValidadorCartaoCredito.deps.json
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\bin\Debug\net10.0\ValidadorCartaoCredito.runtimeconfig.json
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\bin\Debug\net10.0\ValidadorCartaoCredito.dll
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\bin\Debug\net10.0\ValidadorCartaoCredito.pdb
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\ValidadorCartaoCredito.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\ValidadorCartaoCredito.AssemblyInfoInputs.cache
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\ValidadorCartaoCredito.AssemblyInfo.cs
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\ValidadorCartaoCredito.csproj.CoreCompileInputs.cache
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\ValidadorCartaoCredito.dll
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\refint\ValidadorCartaoCredito.dll
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\ValidadorCartaoCredito.pdb
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\ValidadorCartaoCredito.genruntimeconfig.cache
+C:\Users\alexv\OneDrive\Documentos\VsCode\Dio\Cursos\Dotnet\ValidadorCartaoCredito\obj\Debug\net10.0\ref\ValidadorCartaoCredito.dll
